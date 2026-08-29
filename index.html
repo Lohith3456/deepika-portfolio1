@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepika Mothukuri — Financial Analyst · FP&amp;A</title>
+  <meta name="description" content="FP&A portfolio of Deepika Mothukuri — driver-based forecasting, annual operating plans, SaaS revenue analytics, and executive financial reporting." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>📈</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#top"><span class="nav__mark">DM</span><span class="nav__name" id="navName">Deepika Mothukuri</span></a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#work" id="navProjects">Selected work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--outline nav__resume" id="resumeBtn" href="resume.pdf" target="_blank" rel="noopener">Resume ↓</a>
+        <div class="nav__owner" id="ownerMenuWrap">
+          <button type="button" class="nav__avatar-btn" id="ownerMenuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="ownerMenu" aria-label="Owner access">
+            <img id="navAvatar" src="profile.jpg" alt="" />
+          </button>
+          <div class="nav__dropdown" id="ownerMenu" hidden>
+            <div id="ownerUnlocked">
+              <p class="nav__dropdown-title">Owner</p>
+              <p class="nav__dropdown-hint">You can edit the published content.</p>
+              <button type="button" class="nav__dropdown-item" id="ownerEditBtn">Edit content</button>
+              <button type="button" class="nav__dropdown-item" id="ownerLockBtn" hidden>Lock</button>
+            </div>
+            <div id="ownerLocked" hidden>
+              <p class="nav__dropdown-title">Security key</p>
+              <p class="nav__dropdown-hint">Enter the security key to edit this site.</p>
+              <input type="password" id="pwInput" placeholder="Security key" autocomplete="off" />
+              <p class="modal__error mono" id="pwError" hidden>Incorrect security key.</p>
+              <button type="button" class="nav__forgot" id="forgotPwBtn">Forgot password?</button>
+              <div class="nav__dropdown-actions">
+                <button type="button" class="btn btn--ghost btn--small" id="pwCancel">Back</button>
+                <button type="button" class="btn btn--primary btn--small" id="pwSubmit">Unlock</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__text">
+        <p class="eyebrow mono" id="heroEyebrow">FP&amp;A · FINANCIAL ANALYST · DENTON, TX</p>
+        <h1 class="hero__title" id="heroTitle">I turn operating data into plans leadership can act on.</h1>
+        <p class="hero__sub" id="heroSub"></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#experience">View experience</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero__photo-card">
+        <img id="profilePhoto" src="profile.jpg" alt="Portrait of Deepika Mothukuri" title="" draggable="false" />
+        <figcaption class="mono"><span id="photoName">Deepika Mothukuri</span><span class="hero__photo-role" id="photoRole">Financial Analyst · FP&amp;A</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- SIGNATURE LEDGER -->
+    <section class="ledger" aria-label="Key results">
+      <div class="ledger__track container" id="ledgerTrack"><!-- metrics injected --></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section__head"><span class="eyebrow mono">ABOUT</span><h2>The short version</h2></div>
+      <div class="about__grid">
+        <div class="about__body" id="aboutBody"><!-- paragraphs injected --></div>
+        <aside class="about__facts card">
+          <h3 class="mono facts__title">QUICK FACTS</h3>
+          <dl id="factsList"><!-- injected --></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section__head"><span class="eyebrow mono">SKILLS</span><h2>What I work with</h2></div>
+      <div class="skills__grid" id="skillsGrid"><!-- injected --></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience">
+      <div class="section__head"><span class="eyebrow mono">EXPERIENCE</span><h2>Where I've owned the numbers</h2></div>
+      <div class="timeline" id="timeline"><!-- injected --></div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section container" id="work">
+      <div class="section__head"><span class="eyebrow mono">SELECTED WORK</span><h2>Models &amp; pipelines I'm proud of</h2></div>
+      <div class="work__grid" id="workGrid"><!-- injected --></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container" id="education">
+      <div class="section__head"><span class="eyebrow mono">EDUCATION</span><h2>Background</h2></div>
+      <div id="eduList"><!-- injected --></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="section__head"><span class="eyebrow mono">CONTACT</span><h2>Let's talk numbers</h2></div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p id="contactBlurb">Open to FP&amp;A and financial analyst opportunities. The fastest way to reach me is email or the form — I reply within a business day.</p>
+          <ul class="contact__list" id="contactList"><!-- injected --></ul>
+        </div>
+        <form class="contact__form card" id="contactForm" method="POST" action="https://formsubmit.co/mothukurideepika100@gmail.com">
+          <input type="hidden" name="_subject" value="New message from your portfolio site" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="true" />
+          <input type="hidden" name="_next" id="formNext" value="" />
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <label>Your name<input type="text" name="name" required placeholder="Jane Recruiter" /></label>
+          <label>Your email<input type="email" name="email" required placeholder="jane@company.com" /></label>
+          <label>Message<textarea name="message" rows="5" required placeholder="Hi Deepika — we're hiring for…"></textarea></label>
+          <button type="submit" class="btn btn--primary btn--full">Send message</button>
+          <p class="form__note mono">Delivered straight to my inbox.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner mono">
+      <span id="footerLine">© <span id="footerYear"></span> Deepika Mothukuri</span>
+      <span>Built &amp; maintained by me · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </footer>
+
+  <div class="modal" id="recoverModal" hidden>
+    <div class="modal__box card" id="recoverBox">
+      <div id="recoverAsk">
+        <h3>Forgot password</h3>
+        <p class="modal__hint">What is your father's full name?</p>
+        <p class="modal__rules">Type the first name and last name together. No spaces and no special characters.<br />Example: <span class="mono">rameshkumar</span></p>
+        <input type="text" id="fatherInput" placeholder="firstnamelastname" autocomplete="off" spellcheck="false" />
+        <p class="modal__error mono" id="recoverError" hidden></p>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--ghost" id="recoverCancel">Cancel</button>
+          <button type="button" class="btn btn--primary" id="recoverSubmit">Continue</button>
+        </div>
+      </div>
+      <div id="recoverReset" hidden>
+        <h3>Your security key</h3>
+        <p class="modal__hint">The name matched. This is the key that unlocks the editor.</p>
+        <p class="modal__password mono" id="recoveredPassword"></p>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--ghost" id="recoverResetCancel">Close</button>
+          <button type="button" class="btn btn--primary" id="recoverUnlock">Unlock editor</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin: editor drawer -->
+  <div class="editor" id="editor" hidden>
+    <div class="editor__head">
+      <strong class="mono">CONTENT EDITOR</strong>
+      <div class="editor__head-actions">
+        <button class="btn btn--small btn--primary" id="editorSave">Save</button>
+        <button class="btn btn--small btn--outline" id="editorDownload">Download data.js</button>
+        <button class="btn btn--small btn--ghost" id="editorClose">Close</button>
+      </div>
+    </div>
+    <p class="editor__how mono" id="editorHow">Edit, then click <b>Save</b> to keep your changes and lock the editor. To publish for everyone: Download data.js → upload it to GitHub → Commit.</p>
+    <nav class="editor__tabs" id="editorTabs"></nav>
+    <div class="editor__body" id="editorBody"></div>
+  </div>
+
+  <div class="toast mono" id="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
