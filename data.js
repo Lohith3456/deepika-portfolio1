@@ -11,7 +11,7 @@ const PORTFOLIO_DATA = {
     "password": "deepika123"
   },
   "profile": {
-    "name": "Deepika Mothukuri",
+    "name": "deepika143",
     "title": "Financial Analyst · FP&A",
     "tagline": "I turn operating data into plans leadership can act on.",
     "subline": "3+ years owning annual operating plans, driver-based forecasts, and multi-million-dollar budget cycles across SaaS and corporate finance.",
