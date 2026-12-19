@@ -1,4 +1,4 @@
-# Deepika Mothukuri — Portfolio
+# deepika143 — Portfolio
 
 A fast, dependency-free portfolio site. All content lives in **`data.js`** — you never need to touch any other file.
 
